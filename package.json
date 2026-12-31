@@ -1,0 +1,2 @@
+{"name":"intentiq","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},
+"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","pdf-lib":"1.17.1"},"devDependencies":{"vite":"^5.4.0","tailwindcss":"3.4.17","postcss":"8.4.49","autoprefixer":"10.4.20","typescript":"^5.5.0"}}
